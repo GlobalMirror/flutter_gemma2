@@ -6,6 +6,9 @@ Il modello utilizzato in questo progetto è:
 
 gemma-2b-it-gpu-int4.bin
 
+
+Attenzione: Per motivi di dimensioni, il file del modello non è incluso in questo repository. Per eseguire l'applicazione, scarica il modello corrispondente e inseriscilo manualmente nella cartella assets/models/
+
 # Note tecniche sull'esecuzione
 
 * ## Target hardware:
