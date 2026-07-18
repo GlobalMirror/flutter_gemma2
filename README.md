@@ -1,7 +1,9 @@
 # Progetto Flutter per l'esecuzione locale di Google Gemma
 
 Questo progetto nasce come esercitazione pratica sull'integrazione di modelli di intelligenza artificiale in locale all'interno di un'applicazione Flutter, sfruttando funzioni asincrone e stream di dati per gestire l'interazione con l'IA.
+
 Il modello utilizzato in questo progetto è:
+
 gemma-2b-it-gpu-int4.bin
 
 # Note tecniche sull'esecuzione
